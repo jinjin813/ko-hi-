@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>甘さと、やさしさと。 - プレミアムコーヒー牛乳</title>
+    <meta name="description" content="こだわりの焙煎と、なめらかなミルクが織りなす「甘さとやさしさ」。至福のひとときをお届けするプレミアムなコーヒー牛乳です。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Use Zen Maru Gothic for a gentle, rounded feel -->
+    <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header js-fade-in">
+        <div class="logo">Coffee Milk</div>
+        <nav class="nav">
+            <ul>
+                <li><a href="#concept">Concept</a></li>
+                <li><a href="#feature">Feature</a></li>
+                <li><a href="#shop">Online Shop</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero js-fade-in">
+            <!-- Text content moved before image, we'll position it relatively and push it behind -->
+            <div class="hero-content text-behind">
+                <h1 class="hero-title">
+                    <span class="hero-title-line">甘さと、</span>
+                    <span class="hero-title-line">やさしさと。</span>
+                </h1>
+                <p class="hero-subtitle">Melt into a sweet moment.</p>
+            </div>
+
+            <div class="hero-image-container">
+                <img src="hero.png" alt="一面に広がるコーヒー牛乳に浮かぶパッケージ" class="hero-image">
+                <div class="hero-overlay"></div>
+            </div>
+
+            <div class="hero-content text-front">
+                <h2 class="hero-front-title">あなたの人生に、<br>程よい甘さを。</h2>
+                <div class="scroll-indicator">
+                    <span>Scroll</span>
+                    <div class="scroll-line"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Concept Section -->
+        <section id="concept" class="section concept-section js-scroll-fade">
+            <div class="container">
+                <h2 class="section-title">口の中に広がる、確かな「やさしさ」</h2>
+                <div class="concept-content">
+                    <p class="concept-text">
+                        ひとくち飲めば、深みのあるコーヒーの香りと、<br>
+                        とけるように甘いミルクが優しくあなたを包み込みます。<br>
+                        忙しい毎日のなかに、ふっと息をつけるような、<br>
+                        そんな「やさしい」時間をお届けしたい。
+                    </p>
+                    <p class="concept-text mt-2">
+                        私たちは、コーヒーの苦味を抑え、<br>
+                        どこまでもまろやかで、心がほっとするような<br>
+                        究極のアロマ・ブレンドを完成させました。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Feature Section (Cards) -->
+        <section id="feature" class="section feature-section">
+            <div class="container">
+                <div class="feature-grid">
+                    <div class="feature-card js-scroll-fade card-delay-1">
+                        <div class="feature-icon">🌿</div>
+                        <h3 class="feature-title">なめらかな口当たり</h3>
+                        <p class="feature-desc">厳選された生乳を贅沢に使用。とろけるような口溶けが、心を解きほぐします。</p>
+                    </div>
+                    <div class="feature-card js-scroll-fade card-delay-2">
+                        <div class="feature-icon">☕</div>
+                        <h3 class="feature-title">こだわりの微糖焙煎</h3>
+                        <p class="feature-desc">ミルクの甘さを最大限に引き立てるため、専用にローストした豆を使用しています。</p>
+                    </div>
+                    <div class="feature-card js-scroll-fade card-delay-3">
+                        <div class="feature-icon">✨</div>
+                        <h3 class="feature-title">美しいマーブルの海</h3>
+                        <p class="feature-desc">注いだ瞬間から始まる、ミルクとコーヒーが混ざり合う美しいグラデーション。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section id="shop" class="section cta-section js-scroll-fade">
+            <div class="container">
+                <div class="cta-box">
+                    <h2 class="cta-title">あなたの日常に、やさしいひとときを。</h2>
+                    <p class="cta-text">今ならオンラインストア限定のギフトセットもご用意しております。</p>
+                    <a href="#" class="btn-primary">ご購入はこちら</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Coffee Milk Brand. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
